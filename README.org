@@ -1,9 +1,10 @@
-#+title: NumPy 100 Exercises
 #+author: conao3
 
-[[https://github.com/conao3/book-numpy-100-exercise][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/book-numpy-100-exercise.png]]
-[[https://github.com/conao3/book-numpy-100-exercise/blob/master/LICENSE][https://img.shields.io/github/license/conao3/book-numpy-100-exercise.svg?style=flat-square]]
-[[https://github.com/conao3/book-numpy-100-exercise/releases][https://img.shields.io/github/tag/conao3/book-numpy-100-exercise.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="NumPy 100 Exercises: My solutions to 100 NumPy exercises, written in Org mode with explanations" width="880"></p>
+#+html: <p align="center"><strong>My solutions to 100 NumPy exercises, written in Org mode with explanations</strong></p>
+#+html: <p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/book-numpy-100-exercise" alt="License"></a> <a href="https://github.com/conao3/book-numpy-100-exercise/stargazers"><img src="https://img.shields.io/github/stars/conao3/book-numpy-100-exercise?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#overview">Overview</a> | <a href="#getting-started">Getting Started</a> | <a href="#license">License</a></p>
+#+html: <h1>NumPy 100 Exercises</h1>
 
 * Overview
 
